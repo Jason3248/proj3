@@ -1,0 +1,24 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.img-thumbnail{
+    width: 100px;
+
+}
+
+.add-to-cart{
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.product-image:hover{
+    transform: scale(1.05);
+}
+
+.img-thumbnail:hover{
+    border-color: blue;
+}
+
